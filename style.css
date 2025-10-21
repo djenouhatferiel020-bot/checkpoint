@@ -1,0 +1,109 @@
+html {
+  scroll-behavior: smooth;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* styles.css - simple clean styles */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body {
+  padding: 20px;
+  line-height: 1.4;
+  background: linear-gradient(to bottom right, #fff9f2, #ffe9d2);
+  color: #222;
+  font-family: 'Poppins', sans-serif;
+}
+{ padding: 20px; line-height: 1.4; background: #faf8f5; color: #222; }
+header { text-align: center; margin-bottom: 20px; }
+h1 { font-size: 28px; }
+h2 { margin-top: 18px; margin-bottom: 8px; font-size: 20px; }
+main { max-width: 800px; margin: 0 auto; background: #fff; padding: 18px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+ul { list-style: none; margin-bottom: 12px; }
+li { padding: 10px 0; border-bottom: 1px solid #eee; }
+li:last-child { border-bottom: none; }
+strong { display: block; font-size: 16px; margin-bottom: 4px; }
+p { margin: 0; color: #444; font-size: 14px; }
+footer { text-align: center; margin-top: 14px; }
+a { text-decoration: none; color: #0077cc; }
+a:hover { text-decoration: underline; }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #333;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+/* final polish */
+header {
+  background: #f5e8d0;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+header h1 {
+  font-size: 26px;
+  color: #333;
+}
+main {
+  padding: 20px;
+}
+footer {
+  margin-top: 25px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  color: #666;
+}
+/* hover animation for menu items */
+li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+li:hover {
+  background: #fff3e0;
+  transform: scale(1.02);
+}
+/* ======== Responsive Design ======== */
+@media screen and (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  section#menu h1 {
+    font-size: 28px;
+  }
+
+  section#menu ul li {
+    font-size: 18px;
+  }
+
+  section#contact h1 {
+    font-size: 28px;
+  }
+
+  section#contact p {
+    font-size: 16px;
+  }
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
